@@ -1,0 +1,56 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: "Malgun Gothic", "Apple SD Gothic Neo", sans-serif; background: #f4f5f7; color: #222; font-size: 14px; }
+header { background: #1f2937; color: #fff; padding: 12px 20px; display: flex; flex-wrap: wrap; align-items: center; gap: 16px; }
+header h1 { font-size: 18px; margin: 0; }
+nav { display: flex; gap: 6px; flex-wrap: wrap; }
+nav button { background: #374151; color: #fff; border: 0; padding: 7px 12px; border-radius: 6px; cursor: pointer; }
+nav button.active { background: #2563eb; }
+main { max-width: 1100px; margin: 0 auto; padding: 16px; }
+.tab { display: none; }
+.tab.active { display: block; }
+.card { background: #fff; border-radius: 10px; padding: 16px; margin-bottom: 14px; box-shadow: 0 1px 3px rgba(0,0,0,.08); }
+.card h2 { font-size: 16px; margin: 0 0 12px; }
+h3 { font-size: 14px; margin: 14px 0 8px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; }
+label { display: flex; flex-direction: column; gap: 4px; font-size: 12px; color: #555; }
+label.inline { flex-direction: row; align-items: center; gap: 4px; font-size: 13px; color: #222; }
+input, select, textarea { padding: 7px 8px; border: 1px solid #ccc; border-radius: 6px; font-size: 14px; font-family: inherit; }
+textarea { width: 100%; min-height: 56px; }
+.btn { background: #2563eb; color: #fff; border: 0; padding: 7px 12px; border-radius: 6px; cursor: pointer; font-size: 13px; display: inline-block; }
+.btn.sub { background: #e5e7eb; color: #222; }
+.btn.danger { background: #dc2626; color: #fff; }
+.btn.small { padding: 4px 8px; font-size: 12px; }
+.row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+.set-row { display: grid; grid-template-columns: 110px 1fr 1fr 80px 60px; gap: 6px; align-items: center; margin-bottom: 6px; }
+.muted { color: #6b7280; font-size: 12px; }
+.stat-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 10px; }
+.stat { background: #f9fafb; border-radius: 8px; padding: 12px; }
+.stat .v { font-size: 20px; font-weight: bold; margin-top: 4px; }
+.rec { background: #fff; border: 1px solid #e5e7eb; border-radius: 8px; padding: 12px; margin-bottom: 10px; }
+table { width: 100%; border-collapse: collapse; font-size: 13px; }
+th, td { padding: 6px; border-bottom: 1px solid #eee; text-align: left; }
+.up { color: #059669; }
+.down { color: #dc2626; }
+.badge { background: #fef3c7; color: #92400e; padding: 2px 6px; border-radius: 4px; font-size: 11px; }
+canvas { width: 100%; height: auto; border: 1px solid #eee; border-radius: 6px; }
+
+/* 헤더 / 히어로 */
+header { background: linear-gradient(135deg, #0f172a, #1e3a8a); }
+.hero { position: relative; color: #fff; border-radius: 12px; overflow: hidden; margin-bottom: 14px;
+  min-height: 200px; display: flex; align-items: flex-end; padding: 20px;
+  background: linear-gradient(120deg, rgba(15,23,42,.92) 30%, rgba(30,58,138,.55)), #0f172a; }
+.hero.has-photo { background-size: cover; background-position: center 20%; }
+.hero h2 { font-size: 26px; margin: 0 0 6px; letter-spacing: .5px; }
+.hero p { margin: 0; color: #cbd5e1; font-size: 13px; }
+.hero .quote { font-style: italic; color: #fde68a; margin-top: 8px; font-size: 14px; }
+.hero .photo-credit { position: absolute; right: 10px; bottom: 6px; font-size: 10px; color: #94a3b8; }
+
+/* 종목 카드 */
+.ex-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 10px; }
+.ex-card { background: #fff; border: 1px solid #e5e7eb; border-radius: 8px; padding: 10px; border-top: 3px solid #2563eb; }
+.ex-card .kg { display: inline-block; background: #ecfdf5; color: #065f46; font-weight: bold; padding: 2px 6px; border-radius: 4px; margin-top: 6px; }
+.ex-card.none .kg { background: #f3f4f6; color: #6b7280; }
+
+/* 루틴 카드 */
+.rt-day { border-left: 4px solid #2563eb; padding-left: 10px; margin-bottom: 10px; }
+.rt-day .title { font-weight: bold; }
